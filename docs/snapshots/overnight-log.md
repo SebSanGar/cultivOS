@@ -254,3 +254,4 @@
 2026-12-22 01:06 Toronto — N10 — BLOCKED — tests red on arrival (tests/test_alert_frequency.py::test_dominant_type_most_frequent, stale date anchor) and N10 still has no executable spec; needs human review. Recurring since 2026-12-15
 2026-12-23 01:05 Toronto — N10 — BLOCKED — tests red on arrival (tests/test_alert_frequency.py::test_dominant_type_most_frequent, stale date anchor) and N10 still has no executable spec; needs human review. Recurring since 2026-12-15
 2026-12-24 01:05 Toronto — N10 — BLOCKED — tests red on arrival (tests/test_alert_frequency.py::test_dominant_type_most_frequent, stale date anchor) and N10 still has no executable spec; needs human review. Recurring since 2026-12-15
+2026-12-25 01:05 Toronto — N10 — BLOCKED — needs human review — item has no executable spec (only 'needs advisor/human review before ship'); field-level RBAC scope, roles and fields undefined
